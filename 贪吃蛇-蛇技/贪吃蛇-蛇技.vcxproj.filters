@@ -1,0 +1,220 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Core">
+      <UniqueIdentifier>{0012ca56-227a-4c0e-b692-7f240e39c588}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Draw">
+      <UniqueIdentifier>{5a0aaceb-d5db-4e12-a443-5d6f2a449762}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Menu">
+      <UniqueIdentifier>{24b745b7-0566-4d1d-9b1a-8fd9838b858c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Classic">
+      <UniqueIdentifier>{2a70ccc0-bb77-4f20-9c2b-917449233e46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Battle2D">
+      <UniqueIdentifier>{8cb34b3c-2593-404a-86f0-a6b76afc0c91}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Battle3D">
+      <UniqueIdentifier>{aed8fcb3-9c2d-4536-b545-cf29c98b1312}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Net">
+      <UniqueIdentifier>{e0345bfe-71b7-4b26-937b-234c795b6d45}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Common.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Vec.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="MathUtils.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="GameTypes.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Input.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveData.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="App.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Scenes.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="DrawCore.h">
+      <Filter>Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="HUD.h">
+      <Filter>Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="SnakeDraw.h">
+      <Filter>Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="Overlay.h">
+      <Filter>Draw</Filter>
+    </ClInclude>
+    <ClInclude Include="BgSnake.h">
+      <Filter>Menu</Filter>
+    </ClInclude>
+    <ClInclude Include="DemoArt.h">
+      <Filter>Menu</Filter>
+    </ClInclude>
+    <ClInclude Include="B2DTypes.h">
+      <Filter>Battle2D</Filter>
+    </ClInclude>
+    <ClInclude Include="B2DScene.h">
+      <Filter>Battle2D</Filter>
+    </ClInclude>
+    <ClInclude Include="B3DTypes.h">
+      <Filter>Battle3D</Filter>
+    </ClInclude>
+    <ClInclude Include="B3DScene.h">
+      <Filter>Battle3D</Filter>
+    </ClInclude>
+    <ClInclude Include="Client.h">
+      <Filter>Net</Filter>
+    </ClInclude>
+    <ClInclude Include="NetCommon.h">
+      <Filter>Net</Filter>
+    </ClInclude>
+    <ClInclude Include="NetClient.h">
+      <Filter>Net</Filter>
+    </ClInclude>
+    <ClInclude Include="NetBattle2D.h">
+      <Filter>Net</Filter>
+    </ClInclude>
+    <ClInclude Include="NetBattle3D.h">
+      <Filter>Net</Filter>
+    </ClInclude>
+    <ClInclude Include="NetClassic.h">
+      <Filter>Net</Filter>
+    </ClInclude>
+    <ClInclude Include="Countdown.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="SnakeNames.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="ClassicScene.h">
+      <Filter>Classic</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Input.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="SaveData.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="App.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="DrawCore.cpp">
+      <Filter>Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="HUD.cpp">
+      <Filter>Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="SnakeDraw.cpp">
+      <Filter>Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="Overlay.cpp">
+      <Filter>Draw</Filter>
+    </ClCompile>
+    <ClCompile Include="BgSnake.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClCompile Include="DemoArt.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClCompile Include="MenuScene.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClCompile Include="ModeSelectScene.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClCompile Include="SkinSelectScene.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClCompile Include="RecordsScene.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClCompile Include="ClassicScene.cpp">
+      <Filter>Classic</Filter>
+    </ClCompile>
+    <ClCompile Include="B2DInit.cpp">
+      <Filter>Battle2D</Filter>
+    </ClCompile>
+    <ClCompile Include="B2DAI.cpp">
+      <Filter>Battle2D</Filter>
+    </ClCompile>
+    <ClCompile Include="B2DModes.cpp">
+      <Filter>Battle2D</Filter>
+    </ClCompile>
+    <ClCompile Include="B2DRender.cpp">
+      <Filter>Battle2D</Filter>
+    </ClCompile>
+    <ClCompile Include="B2DScene.cpp">
+      <Filter>Battle2D</Filter>
+    </ClCompile>
+    <ClCompile Include="B3DInit.cpp">
+      <Filter>Battle3D</Filter>
+    </ClCompile>
+    <ClCompile Include="B3DAI.cpp">
+      <Filter>Battle3D</Filter>
+    </ClCompile>
+    <ClCompile Include="B3DModes.cpp">
+      <Filter>Battle3D</Filter>
+    </ClCompile>
+    <ClCompile Include="B3DRender.cpp">
+      <Filter>Battle3D</Filter>
+    </ClCompile>
+    <ClCompile Include="B3DScene.cpp">
+      <Filter>Battle3D</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="B2DTrail.cpp">
+      <Filter>Battle2D</Filter>
+    </ClCompile>
+    <ClCompile Include="B3DTrail.cpp">
+      <Filter>Battle3D</Filter>
+    </ClCompile>
+    <ClCompile Include="B3DCamera.cpp">
+      <Filter>Battle3D</Filter>
+    </ClCompile>
+    <ClCompile Include="NetClient.cpp">
+      <Filter>Net</Filter>
+    </ClCompile>
+    <ClCompile Include="LobbyScene.cpp">
+      <Filter>Net</Filter>
+    </ClCompile>
+    <ClCompile Include="RoomScene.cpp">
+      <Filter>Net</Filter>
+    </ClCompile>
+    <ClCompile Include="NetBattle2D.cpp">
+      <Filter>Net</Filter>
+    </ClCompile>
+    <ClCompile Include="NetBattle3D.cpp">
+      <Filter>Net</Filter>
+    </ClCompile>
+    <ClCompile Include="NetClassic.cpp">
+      <Filter>Net</Filter>
+    </ClCompile>
+    <ClCompile Include="PlayModeScene.cpp">
+      <Filter>Menu</Filter>
+    </ClCompile>
+    <ClCompile Include="NetModeSelectScene.cpp">
+      <Filter>Net</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

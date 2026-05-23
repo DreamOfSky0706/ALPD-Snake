@@ -1,0 +1,114 @@
+﻿#pragma once
+#include "Scene.h"
+#include "GameTypes.h"
+#include "B2DTypes.h"
+#include "Countdown.h"
+
+class Battle2DScene final : public Scene
+{
+    Countdown countdown_;
+    Mode2D mode;
+    double worldW{ 6400 };
+    double worldH{ 4600 };
+    std::vector<Snake2D> snakes;
+    std::vector<Food2D> foods;
+    Vec2 camera;
+    double elapsed{};
+    bool done{};
+    bool won{};
+    bool committed{};
+    std::wstring msg;
+    double stormRadius{};
+    double stormMinRadius{};
+    Vec2 stormCenter{};
+    Vec2 stormNextCenter{};
+    int stormPhase{};
+    double stormPhaseTimer{};
+    bool stormPaused{};
+    double stormNextRadius{};
+    double fogStormRadius{};
+    double fogStormMinRadius{};
+    Vec2 fogStormCenter{};
+    Vec2 fogStormNextCenter{};
+    int fogStormPhase{};
+    double fogStormPhaseTimer{};
+    bool fogStormPaused{};
+    double fogStormNextRadius{};
+    std::vector<Vec2> beacons;
+    double beaconTimer{ 180.0 };
+    std::vector<PortalPair2D> portals;
+    double portalFoodTimer{};
+    double fogBaseRadius{ 640 };
+    std::vector<GravWell2D> gravWells;
+    double reinforceTimer{};
+    int reinforceSerial{};
+    RECT retryRc_{};
+    RECT menuRc_{};
+    bool resultInited_{};
+    static constexpr double NORMAL_SPEED = 172.0;
+    static constexpr double BOOST_SPEED = 330.0;
+    static constexpr double TURN_RATE = 8.5;
+    bool paused_{};
+    RECT pauseContinueRc_{};
+    RECT pauseReturnRc_{};
+
+public:
+    explicit Battle2DScene(Mode2D m);
+    void onEnter(App& app) override;
+    void onExit(App& app) override;
+    void update(App& app, double dt) override;
+    void render(App& app) override;
+    int isize() const;
+    std::vector<BotSpec2D> botPool() const;
+    Vec2 wCenter() const;
+    Vec2 randPos(double m = 80) const;
+    Vec2 toScr(const Vec2& p) const;
+    bool onScr(const Vec2& p, double m = 30) const;
+    double radFromScore(const Snake2D& s) const;
+    int wantSegs(const Snake2D& s) const;
+    void syncShape(Snake2D& s);
+    void addScore(Snake2D& s, double d);
+    Snake2D* playerSnake();
+    const Snake2D* playerSnake() const;
+    int aliveCount() const;
+    int playerRank() const;
+    int chooseBrain(Mind2D m) const;
+    Vec2 trailPointAt(const std::deque<TrailPt2D>& trail, double dist) const;
+    void rebuildBodyFromTrail(Snake2D& s);
+    void trimTrail(Snake2D& s);
+    void clampToWorld(Snake2D& s);
+    void moveSnake(Snake2D& s, double dt);
+    void applyPortals();
+    Vec2 portalRoute(const Vec2& from, const Vec2& tgt) const;
+    void generatePortals();
+    Vec2 boundaryForce(const Vec2& h) const;
+    void updatePlayer(App& app, Snake2D& s, double dt);
+    void updateAI(int index, double dt);
+    void updateAlliances(double dt);
+    Vec2 modeObjective(int idx) const;
+    bool canPlace(const Vec2& p, double minD, bool keepAway) const;
+    Vec2 findSpawn(bool reinf, Vec2& iDir) const;
+    Snake2D makeSnake(const std::wstring& name, bool player, Mind2D mind, COLORREF baseCol, double aggr, double caut, double gre, double objBias, bool reinf = false);
+    void initGame();
+    void spawnReinf();
+    void addSmallFood();
+    void addSmallFoodAt(const Vec2& p);
+    void addBigFood(const Vec2& p);
+    void maintainFoods();
+    void consumeFoods();
+    void killSnake(int idx, int killer);
+    void handleCollisions();
+    void applyMode(double dt);
+    void planNextCircle();
+    void applyStorm(double dt);
+    void planFogNextCircle();
+    void applyFogStorm(double dt);
+    void applyBeacon(double dt);
+    void applyPortalFood(double dt);
+    void applyFog(double dt);
+    void applyGravity(double dt);
+    void drawWorld() const;
+    void drawMiniMap() const;
+    void drawHUD() const;
+    void drawResult() const;
+};
