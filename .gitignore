@@ -361,3 +361,12 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Game save files
+*.dat
+
+# Large media files (exceeds GitHub 100MB limit)
+*.mp4
+*.zip
+*.rar
+*.7z
